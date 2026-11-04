@@ -74,7 +74,7 @@ async function listarProdutos() {
         const item = document.createElement("li");
 
         item.innerText =
-            produto.id + " - " + produto.nome + " preço " + produto.preco ;
+            produto.id + " - " + produto.nome + " PREÇO: " + produto.preco ;
 
         lista.appendChild(item);
 
